@@ -11,3 +11,7 @@ Desenvolvimento de Sistemas
 ## Turma
 
  3 DS
+
+ ## Objetivo
+
+Praticar os principais comandos do Git e GitHub.
